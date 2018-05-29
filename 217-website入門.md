@@ -9,7 +9,6 @@
 - 開発への参加方法
 - 217-website のhtml
 - github.com からのコード編集方法
-- github wiki の編集方法
 
 
 ### 説明しないこと
@@ -23,6 +22,7 @@
 ### 余裕がある場合に説明すること
 入門で覚えるにはハードルが高いため別枠にしています。
 
+- github wiki の編集方法
 - Github desktop の使い方
 - 公開式暗号方式とは
 - ssh key の設定方法
@@ -59,4 +59,5 @@ https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83
 ### github.com からのコード編集方法
 まずは [README](https://github.com/217-org/website/blob/master/README.md) に名前を追加してみましょう。
 
-### github wiki の編集方法
+リンク先の画面右に鉛筆マークがあるので、それを押下すると編集モードになります。
+編集が終わったら、画面下部のフォーム「Commit changes」に編集概要を記載して、緑色のCommit changesボタンを押下して下さい。編集が確定します。
