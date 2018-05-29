@@ -57,7 +57,8 @@ https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83
     - ここの更新は少し知識が必要なので、基本的には触らなくて大丈夫です。
 
 ### github.com からのコード編集方法
-まずは [README](https://github.com/217-org/website/blob/master/README.md) に名前を追加してみましょう。
+0. まずは [README](https://github.com/217-org/website/blob/master/README.md) に名前を追加してみましょう。
 
-リンク先の画面右に鉛筆マークがあるので、それを押下すると編集モードになります。
-編集が終わったら、画面下部のフォーム「Commit changes」に編集概要を記載して、緑色のCommit changesボタンを押下して下さい。編集が確定します。
+1. リンク先の画面右に鉛筆マークがあるので、それを押下すると編集モードになります。
+2. 今回は、contributors　に自分の名前を追加しましょう。
+3. 編集が終わったら、画面下部のフォーム「Commit changes」に編集概要を記載し、緑色のCommit changesボタンを押下して下さい。編集が確定します。
