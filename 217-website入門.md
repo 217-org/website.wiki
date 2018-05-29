@@ -52,7 +52,11 @@ https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83
 - index.html がトップページ
     - 全ての要素をトップページに置いています
     - 規模が大きくなったらページを分割するつもり
+- subtrees/now-ui-kit
+    - ライブラリのように使っています
+    - ここの更新は少し知識が必要なので、基本的には触らなくて大丈夫です。
 
 ### github.com からのコード編集方法
+まずは [README](https://github.com/217-org/website/blob/master/README.md) に名前を追加してみましょう。
 
 ### github wiki の編集方法
