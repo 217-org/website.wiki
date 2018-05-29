@@ -18,6 +18,7 @@
 - orgの概念
 - リポジトリの概念
 - github issueの使い方
+- now-ui-kit について
 
 ### 余裕がある場合に説明すること
 入門で覚えるにはハードルが高いため別枠にしています。
@@ -42,6 +43,7 @@ https://guides.github.com/
 https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A#_%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A
 
 ### 開発への参加方法
+招待制なので github アカウントを
 
 ### 217-website のhtml
 
