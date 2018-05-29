@@ -43,9 +43,15 @@ https://guides.github.com/
 https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A#_%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A
 
 ### 開発への参加方法
-招待制なので github アカウントを
+招待制なので下記のいずれかでご連絡下さい。
+-  [@Chomochomo](https://twitter.com/ChomochomoAlt)にgithubのアカウント名を伝える
+- [issue](https://github.com/217-org/website/issues/new) に招待して欲しい旨とgithubのアカウント名を書く
+
 
 ### 217-website のhtml
+- index.html がトップページ
+    - 全ての要素をトップページに置いています
+    - 規模が大きくなったらページを分割するつもり
 
 ### github.com からのコード編集方法
 
