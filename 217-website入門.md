@@ -38,7 +38,12 @@ https://guides.github.com/
 ## 説明
 
 ### 会員登録
+https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A#_%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A
+
 ### 217-org への参加方法
+
 ### 217-website のhtml
+
 ### github.com からのコード編集方法
+
 ### github wiki の編集方法
